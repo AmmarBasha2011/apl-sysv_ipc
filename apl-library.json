@@ -1,20 +1,20 @@
 {
-  "name": "sysv_ipc",
-  "package": "sysv_ipc",
-  "version": "1.0.0",
-  "title": "مكتبة sysv_ipc — مكتبة sysv_ipc للغة APL للغة APL",
-  "description": "مكتبة sysv_ipc للغة APL. كلمات عربية للغة APL تلف حزمة sysv_ipc.",
-  "entry": "sysv_ipc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sysv_ipc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sysv_ipc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sysv_ipc"
+ "name": "sysv_ipc",
+ "package": "sysv_ipc",
+ "version": "1.0.0",
+ "title": "مكتبة sysv_ipc للغة APL",
+ "description": "مكتبة sysv_ipc للغة APL. كلمات عربية للغة APL تلف حزمة sysv_ipc.",
+ "entry": "sysv_ipc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sysv_ipc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sysv_ipc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sysv_ipc"
 }
