@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة sysv_ipc للغة APL
 
 مكتبة sysv_ipc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sysv_ipc`.
